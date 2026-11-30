@@ -1,5 +1,9 @@
 # SyncStream ADJD - Releases
 
+## v1.3.1 - 2026-11-30
+
+- On the Meeting Room and Discussion Room displays, a finger on a text field of a website (a user name, a password, a search box) now brings up the Windows touch keyboard, and it goes away when the field is left; what is typed on it goes into the field
+
 ## v1.3.0 - 2026-11-27
 
 - Websites on the kiosk are drawn at the kiosk screen's own resolution, pixel for pixel, so text is as sharp as in a browser on the same screen
