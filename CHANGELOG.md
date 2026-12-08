@@ -1,5 +1,10 @@
 # SyncStream ADJD - Releases
 
+## v1.3.4 - 2026-12-08
+
+- The Kinetic PC (the PC that drives the four pillar screens) is now one of the kiosk's fixed PCs, like the Server PC and the Discussion Room PC. Settings > IP Addresses has a KINETIC PC row, blank until its address is set on site; once it is saved, the kiosk sends the pillars' content, the scenes' content, the sync and Update Now straight to that address. While the row is blank the kiosk finds the pillar screens on the network as before, and the row shows the address a pillar screen answers from
+- Settings > Software Update on the kiosk lists the Kinetic PC and its version under the Server PC and the Discussion Room PC. The time of the last check now stands on the Latest line
+
 ## v1.3.3 - 2026-12-08
 
 - Websites on the kiosk and on the Meeting Room and Discussion Room displays: a finger now works a site's own lists the way it does in a browser - a drop-down filter, a date, a time or a colour opens as the site shows it, a finger scrolls the list and a tap picks the item, and the page's filters update as they do in Chrome
