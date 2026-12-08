@@ -1,5 +1,12 @@
 # SyncStream ADJD - Releases
 
+## v1.3.2 - 2026-12-08
+
+- Kinetic Pillar Control: Scene 1, Scene 2 and Scene 3 now drive the pillars' motions. A tap sends the motion command (Scene 1 = A, Scene 2 = B, Scene 3 = C) to the pillars' motion controller and, at the same moment, shows that scene's picture or film across all four pillar screens, rising from black; a second tap sends the command again and starts the content from the top
+- A scene ends, and the pillars go back to what was placed on them, when Full Screen, 4 Ã— 1, 2 Ã— 1 or Reset is pressed or content is placed on a pillar. A dot on a scene button means content is set for it. The Save button and the saved scenes are removed; Reset takes the whole row
+- Content Console: a new Kinetic Pillars section. Picture and film links (JPG, PNG or MP4) are kept as Saved Links, as many as needed (add, rename, reorder, remove), and each scene picks one from a list, or nothing (the scene then sends its motion only); previews are divided at the four pillars' seams. The kiosk picks up a change within about five seconds and keeps the last links it received
+- Settings > IP Addresses: a KINETIC PILLARS row for the motion controller's address (blank until it is assigned) and a MOTION LINK row: command port 8008, reply port 4245, UDP or TCP, the letter alone or the letter and Enter. Whatever the controller sends back is shown beside its address
+
 ## v1.3.1 - 2026-11-30
 
 - On the Meeting Room and Discussion Room displays, a finger on a text field of a website (a user name, a password, a search box) now brings up the Windows touch keyboard, and it goes away when the field is left; what is typed on it goes into the field
