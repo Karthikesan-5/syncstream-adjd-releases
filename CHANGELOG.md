@@ -1,5 +1,10 @@
 # SyncStream ADJD - Releases
 
+## v1.3.3 - 2026-12-08
+
+- Websites on the kiosk and on the Meeting Room and Discussion Room displays: a finger now works a site's own lists the way it does in a browser - a drop-down filter, a date, a time or a colour opens as the site shows it, a finger scrolls the list and a tap picks the item, and the page's filters update as they do in Chrome
+- A value picked from such a list on the kiosk is set on the display showing the same page, and the other way round; the list itself opens only on the screen being touched
+
 ## v1.3.2 - 2026-12-08
 
 - Kinetic Pillar Control: Scene 1, Scene 2 and Scene 3 now drive the pillars' motions. A tap sends the motion command (Scene 1 = A, Scene 2 = B, Scene 3 = C) to the pillars' motion controller and, at the same moment, shows that scene's picture or film across all four pillar screens, rising from black; a second tap sends the command again and starts the content from the top
