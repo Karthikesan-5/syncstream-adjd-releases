@@ -1,5 +1,14 @@
 # SyncStream ADJD - Releases
 
+## v1.3.5 - 2026-12-09
+
+- A web page that stops answering no longer freezes the software. Until now, if the engine that draws a web page stopped answering, the kiosk or a display could stop with it until the software was closed and started again. Now the software goes on working, starts that engine again by itself after 12 seconds without a picture from it, and opens the same page again. No restart is needed
+- Every screen now writes down what each website did on it: that it opened and in how many seconds, or that this PC could not open it and the reason. A web page is fetched by the PC that shows it, over that PC's own network connection, so a page that is fine on one screen and white on another is explained by that screen's own record
+- If the software's own screen ever stands still for more than five seconds, that is written down with the time, what it was waiting for, and how long it lasted
+- New page: Settings > Report. The kiosk and every display screen now keep a record of what they do on the network, with the date and time on each line: each PC coming on line or not answering (and for how long), how quickly each display answers the kiosk, everything sent to a display and received by it under the same number, every call to the content server that failed or was slow, each file fetched with its size and time, and any moment the screen stood still
+- Download Report on that page saves the record of every screen of that PC as one file, ADJD_Report_(date)_(time)_(PC name).zip, in Documents > ADJD Report. Press it on each PC whose record is wanted; the page shows the name of the file saved. The record is kept for 7 days, one file a day, and is never sent anywhere
+- The saved file holds the record and the software's plain logs only. No settings file is included, and keys, PINs and passcodes are taken out of every line
+
 ## v1.3.4 - 2026-12-08
 
 - The Kinetic PC (the PC that drives the four pillar screens) is now one of the kiosk's fixed PCs, like the Server PC and the Discussion Room PC. Settings > IP Addresses has a KINETIC PC row, blank until its address is set on site; once it is saved, the kiosk sends the pillars' content, the scenes' content, the sync and Update Now straight to that address. While the row is blank the kiosk finds the pillar screens on the network as before, and the row shows the address a pillar screen answers from
