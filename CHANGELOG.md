@@ -1,5 +1,12 @@
 # SyncStream ADJD - Releases
 
+## v1.3.6 - 2026-12-10
+
+- The software no longer closes by itself when the content server does not answer. Until now, if the address of the content server gave no answer at all (for example, the kiosk's PC was on a different network from the Server PC), the kiosk closed by itself within about two minutes of every start. It now keeps running, shows the content it already has, and takes new content as soon as the server answers again
+- The same protection is in the display software and in the software update check: a server that gives no answer can no longer close the software
+- Settings > Report: a call to the content server that gets no answer is now written in plain words, with the time it waited (for example: no answer within 8 s)
+- Settings > Report: the downloaded file held the kiosk's record twice, in a folder named kiosk and again in a folder named this-screen. Each record is now in the file once
+
 ## v1.3.5 - 2026-12-09
 
 - A web page that stops answering no longer freezes the software. Until now, if the engine that draws a web page stopped answering, the kiosk or a display could stop with it until the software was closed and started again. Now the software goes on working, starts that engine again by itself after 12 seconds without a picture from it, and opens the same page again. No restart is needed
