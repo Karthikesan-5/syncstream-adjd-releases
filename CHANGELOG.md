@@ -1,5 +1,13 @@
 # SyncStream ADJD - Releases
 
+## v1.3.7 - 2026-12-11
+
+- The site's addresses are built in: Server PC 10.100.49.231 (Meeting Room, Ticker and the content), Kiosk PC 10.100.49.238, Discussion Room PC 10.100.49.233 and the Kinetic PC 10.100.49.188, which also receives the pillars' motion commands. A PC that kept the earlier list (10.100.49.230 / .238 / .232) moves to the new addresses by itself; addresses typed on a PC by hand stay as they are
+- The content console is now at http://10.100.49.231:8790/cms/
+- New Settings > Watchdog on the kiosk and on every display: when the software closes by itself or its screen stops answering for 60 seconds, it is started again in about ten seconds. Closing it on purpose (Exit Application, Alt+F4, a software update) closes it for good
+- The watchdog is on as delivered on the kiosk, the Server PC and the Discussion Room PC, and off on the Kinetic PC. The kiosk's Watchdog page switches it on or off for the kiosk, the Server PC and the Discussion Room PC; each display PC's own Watchdog page switches its own
+- Settings > Report: every time the watchdog started the software again is written in the record (WATCHDOG)
+
 ## v1.3.6 - 2026-12-10
 
 - The software no longer closes by itself when the content server does not answer. Until now, if the address of the content server gave no answer at all (for example, the kiosk's PC was on a different network from the Server PC), the kiosk closed by itself within about two minutes of every start. It now keeps running, shows the content it already has, and takes new content as soon as the server answers again
