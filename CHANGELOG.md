@@ -1,5 +1,11 @@
 # SyncStream ADJD - Releases
 
+## v1.4.0 - 2026-12-14
+
+- Kinetic Pillars: the pillars no longer switch on their own between the content sent and an earlier picture. The pillars now follow one kiosk only, the one last used, so content placed or a scene started stays on the pillars
+- Kiosk: only one copy of the kiosk can run on a PC. Starting it a second time brings the kiosk that is already running to the front instead of opening another copy. Two copies running at once had made the pillars switch between two pictures every second
+- Scene 1, Scene 2 and Scene 3 on Kinetic Pillar Control checked again: each sends its motion (A, B or C) and plays the picture or film set for it in the Content Console across all four pillars
+
 ## v1.3.9 - 2026-12-14
 
 - Ticker LED: new Pause button on the kiosk's Ticker Control > Content page, beside Remove Content. Pause stops the picture or film from sliding and keeps it standing still in the centre of the Ticker LED; Play lets it slide again. A welcome or live message still plays over it, and then the still picture comes back
