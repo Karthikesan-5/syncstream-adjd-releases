@@ -1,5 +1,15 @@
 # SyncStream ADJD - Releases
 
+## v1.3.8 - 2026-12-11
+
+- Web pages on the Meeting Room and Discussion Room displays answer a finger at once: a tap on a button, a filter or a drop-down list clicks the moment the finger lifts, also after a longer or slightly moving press. The page's own menu (back, forward, reload) opens only when the finger is held still until the gold ring is full, about 3 seconds
+- A hand or palm resting on the glass is no longer taken as a touch and no longer zooms or moves the page. A second finger that stays still while another one taps is left out
+- Website Search on the kiosk: the on-screen keyboard opens only when a field on the page is tapped, so it no longer covers a page that has just opened
+- Kinetic PC: new choice Four Outputs in Settings > Display. Each of the PC's four screen outputs shows one pillar. On a PC with four or more screens it is the setting as delivered. Identify shows each pillar's number on its own screen; tap two screens on the page to swap them, and the order is kept
+- Kinetic pillars when nothing is playing: the ADJD logo stands across pillars 2 and 3, half on each, and pillars 1 and 4 are black
+- Kinetic Pillar Control on the kiosk: the preview shows four separate tall frames in the real pillars' proportions
+- The software's memory no longer grows while it runs. Until now each display took about 40 to 150 MB more every hour, even when idle
+
 ## v1.3.7 - 2026-12-11
 
 - The site's addresses are built in: Server PC 10.100.49.231 (Meeting Room, Ticker and the content), Kiosk PC 10.100.49.238, Discussion Room PC 10.100.49.233 and the Kinetic PC 10.100.49.188, which also receives the pillars' motion commands. A PC that kept the earlier list (10.100.49.230 / .238 / .232) moves to the new addresses by itself; addresses typed on a PC by hand stay as they are
