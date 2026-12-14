@@ -1,5 +1,10 @@
 # SyncStream ADJD - Releases
 
+## v1.3.9 - 2026-12-14
+
+- Ticker LED: new Pause button on the kiosk's Ticker Control > Content page, beside Remove Content. Pause stops the picture or film from sliding and keeps it standing still in the centre of the Ticker LED; Play lets it slide again. A welcome or live message still plays over it, and then the still picture comes back
+- Ticker LED: a live message sent with Add to Queue while the Ticker shows only the ADJD logo now plays at once. Until now it waited behind the logo and never appeared
+
 ## v1.3.8 - 2026-12-11
 
 - Web pages on the Meeting Room and Discussion Room displays answer a finger at once: a tap on a button, a filter or a drop-down list clicks the moment the finger lifts, also after a longer or slightly moving press. The page's own menu (back, forward, reload) opens only when the finger is held still until the gold ring is full, about 3 seconds
