@@ -1,5 +1,12 @@
 # SyncStream ADJD - Releases
 
+## v1.4.1 - 2026-12-15
+
+- Kinetic Pillars: Scene 1, Scene 2 and Scene 3 now send their motion (A, B or C) to the pillars' motion controller, the address the site gave for it. The pictures and films still go to the Kinetic PC as before. A kiosk that held the Kinetic PC's address as the controller moves to the new one by itself
+- Settings > Pillar Motion (new page on the kiosk): Release Stop (RS), Return Home (Z) and Set Home (HOME) for the pillars' motion, for use after an emergency stop. Set Home asks for a second tap before it is sent. The page also shows the controller's address and the last command sent or reply heard
+- Kinetic Pillar Control: emergency stop. Drawing three clockwise circles with one finger over the pillars sends the stop (ESTOP) to the motion controller. The pillars pulse red and the line under them says the stop was sent; the pictures and films keep playing
+- Content Console > Kinetic Pillars: each scene has its own link box again. Paste the picture or film link, press Save, and the scene plays it on the kiosk within about 5 seconds. The Saved Links list and its drop-down are removed
+
 ## v1.4.0 - 2026-12-14
 
 - Kinetic Pillars: the pillars no longer switch on their own between the content sent and an earlier picture. The pillars now follow one kiosk only, the one last used, so content placed or a scene started stays on the pillars
