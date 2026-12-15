@@ -1,5 +1,12 @@
 # SyncStream ADJD - Releases
 
+## v1.4.2 - 2026-12-15
+
+- Watchdog on every PC: the watchdog is now on as delivered on the Kinetic PC too, as on the kiosk, the Server PC and the Discussion PC. A PC where it was switched off by hand keeps its setting
+- Start after a restart: with the watchdog on, the software adds itself to Windows start-up from the folder it runs from, so it starts again when the PC is restarted, and updates keep it right. Older start-up shortcuts of the software from other folders are removed, so only one copy starts. One that Windows only lets an administrator remove is named on the Watchdog page, to be removed by hand
+- Settings > Watchdog: each PC's row now also says whether the software starts with Windows after a restart, and the Kinetic PC has its own row. On a display PC the page also says whether Windows signs in by itself after a restart. Windows auto sign-in is a Windows setting made on each PC
+- Kinetic Pillar Control: a new URL choice in the content drop-down lists the picture and film links added in the Content Console (Kinetic Pillars > Pillar Links, as many as needed). Put one on any pillar or across all four, like a picture or film from the CMS; the pillars play it straight from its link. All Media lists them too
+
 ## v1.4.1 - 2026-12-15
 
 - Kinetic Pillars: Scene 1, Scene 2 and Scene 3 now send their motion (A, B or C) to the pillars' motion controller, the address the site gave for it. The pictures and films still go to the Kinetic PC as before. A kiosk that held the Kinetic PC's address as the controller moves to the new one by itself
