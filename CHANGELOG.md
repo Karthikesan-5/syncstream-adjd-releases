@@ -1,5 +1,14 @@
 # SyncStream ADJD - Releases
 
+## v1.4.3 - 2026-12-15
+
+- Kinetic Pillar Control, two stops: three clockwise circles over the pillars now send a rotation stop (S) - the pillars stop turning, with a gold pulse on the screen. Three anticlockwise circles send the emergency stop (ESTOP), with the red pulse as before. Each says on the screen whether the pillars took it. Settings > Pillar Motion lists both
+- Web page links on the pillars: a link added in the Content Console (Kinetic Pillars > Pillar Links) that is not a picture or a film file is a web page. It is now shown live on the pillar it is put on, across its whole screen; before, it was taken for a film and the pillar stayed black. Picture and film links work as before
+- Kinetic Pillar Control on the kiosk: a web page link's tile, and the pillar of the preview it is put on, show a picture of the page, taken again about every 10 seconds while the page is shown. Until the picture comes, or if the page cannot be opened from the kiosk, they show the web page mark and the link's name
+- Content Console, Kinetic Pillars: the scenes are motion only - Scene 1 sends A, Scene 2 sends B, Scene 3 sends C, and the pillar screens keep what they show. Pictures, films and web pages are set only under Pillar Links; on the kiosk they are under URL, to put on any pillar
+- A pillar link changed in the Content Console (a new address for the same link) now changes on every pillar showing it, within about 5 seconds; before, the pillar kept the old address
+- Content Console, Pillar Links: each link shows the date it was added and its last update; its name, address and place in the list can be changed. A web page link is marked Web page (it was marked Check link) and saves without a warning
+
 ## v1.4.2 - 2026-12-15
 
 - Watchdog on every PC: the watchdog is now on as delivered on the Kinetic PC too, as on the kiosk, the Server PC and the Discussion PC. A PC where it was switched off by hand keeps its setting
