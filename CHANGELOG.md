@@ -1,5 +1,20 @@
 # SyncStream ADJD - Releases
 
+## v1.4.4 - 2026-12-16
+
+- Leap Motion sensor: Expert mode is now on by default on the room displays, with the sensor on the desk in front of the presenter. A display that was set to another placement is set to Desk once, and its cursor calibration starts again
+- Leap Motion, Expert gestures: point = the cursor; a short push forward = a click (on a film: play or pause); an open hand swiped left or right = next or previous (on a film: 10 seconds back or forward; on a web page: back or forward); a closed fist moved up or down = the next or previous PDF page, or scrolls a web page; a closed fist held still = pause, the hand opened again = play; a pinch = zoom; a swipe up = home, a swipe down = all pages
+- Leap Motion, calibration: point at each target and hold the finger still for a second - a ring fills and the point is taken. A push is no longer needed
+- Leap Motion, clicks: a gentle push is enough (a fast push was needed before), also when the thumb moves a little
+- Leap Motion, fewer wrong page turns: pointing or moving the cursor no longer turns a page, a jump in the sensor's tracking is ignored, and two swipes need a short pause between them
+- Leap Motion: a hand held too low over the sensor shows Raise Your Hand Higher, and a sensor turned the other way round is found by itself
+- Websites that ask for a user name and password (such as Live Apps) now ask in the software's own Sign In panel, typed with the kiosk keyboard - no window opens outside the software. Remember On This Kiosk keeps the sign-in for that site, so it opens by itself next time; Settings > WEBPAGES > FORGET WEBSITE SIGN-INS clears them. A room display showing the page gets the sign-in from the kiosk
+- Websites: a page's own messages (alerts, questions, a box to type in) show as the software's box, and the page gets the answer - before, the page engine answered every question Cancel by itself and the message never showed. Choosing files, printing and links to other programs (mail, phone) stay inside the software, with a short note on the screen
+- The Windows taskbar stays hidden while the software runs full screen, and any window of the web engine outside the software is closed at once
+- Kiosk keyboard on websites: it opens on any tap on a text field - also on a zoomed-in page and on a field inside a part of the page from another site - and never covers the field tapped: it opens below it, or above it when there is no room below
+- Kiosk keyboard: drag its top bar to move it, and drag its lower right corner to make it smaller or larger (60 to 100 percent, kept for next time). The top bar shows what the field holds, a password as dots
+- Settings > REPORT > DOWNLOAD REPORT now also includes the Leap sensor's last hand recordings (Diagnostics > Record), so the gestures can be tuned from the site
+
 ## v1.4.3 - 2026-12-15
 
 - Kinetic Pillar Control, two stops: three clockwise circles over the pillars now send a rotation stop (S) - the pillars stop turning, with a gold pulse on the screen. Three anticlockwise circles send the emergency stop (ESTOP), with the red pulse as before. Each says on the screen whether the pillars took it. Settings > Pillar Motion lists both
