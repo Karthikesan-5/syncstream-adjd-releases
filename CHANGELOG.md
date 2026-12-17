@@ -1,5 +1,15 @@
 # SyncStream ADJD - Releases
 
+## v1.4.5 - 2026-12-17
+
+- Stay awake: while the software runs, the PC does not go to sleep, turn its screen off or lock by itself. It is on by default on every PC. When the software is closed, Windows follows its own settings again. A lock that the site's IT forces by policy still applies
+- Leap Motion, Expert gestures: the sensor now follows the whole hand - thumb, fingers and palm - not the index finger alone
+- Leap Motion: the cursor stays on the screen while the thumb and index finger are pinched, and moves with the hand
+- Leap Motion, zoom in: pinch, hold for half a second (the cursor shows +), then move the thumb and index finger apart. Zoom out: hold the hand open for half a second (the cursor shows -), then bring the thumb and index finger together
+- Leap Motion, zoom: the part under the cursor stays under the cursor and the rest grows around it, as with a mouse wheel on a PDF. It works the same on pictures, PDF pages, films and websites, from 1x to 4x, and it moves smoothly with the fingers
+- Leap Motion, next and previous: move the whole open hand from right to left for next, from left to right for previous. Drawing circles with a finger no longer changes the picture
+- Leap Motion, clicks: opening or closing the fingers is no longer taken as a click
+
 ## v1.4.4 - 2026-12-16
 
 - Leap Motion sensor: Expert mode is now on by default on the room displays, with the sensor on the desk in front of the presenter. A display that was set to another placement is set to Desk once, and its cursor calibration starts again
