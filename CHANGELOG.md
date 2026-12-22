@@ -1,5 +1,16 @@
 # SyncStream ADJD - Releases
 
+## v1.4.6 - 2026-12-22
+
+- Leap Motion, scrolling: move the whole open hand up or down, the same way it moves left or right for next and previous. One stroke is one step, and the content follows the hand: hand up goes further down, hand down goes back up
+- Leap Motion, what the up and down stroke does: on a website it scrolls the page; on a PDF or document it goes to the next or previous page; on a zoomed picture or page it moves the view. On a picture at its full size and on a film it does nothing
+- Leap Motion, closed fist: a fist held still pauses a film and opening the hand plays it again. The fist no longer scrolls or turns pages. A fist moved up goes Home, a fist moved down shows All Pages
+- Leap Motion, selecting: while the finger pushes forward a ring fills around the cursor, and a tick shows when the click is taken - the same kind of mark the zoom shows
+- The PCs now find each other by computer name instead of by IP address. The four computer names of the site are set by default. On a PC updated from an earlier version the list takes the names by itself, and the address it used before is kept as a reserve
+- Settings > IP ADDRESSES: each PC's box takes a computer name or an IP address. The page has letter keys, and beside each box it shows the address the name has now, or Name Not Found
+- Settings > IP ADDRESSES, new switch IP ADDRESSES ON / OFF. On (the default): a box may hold a name or an address, and when a name is not found the address used before is tried. Off: computer names only. The kiosk sends the list and the switch to every PC
+- The pillars' motion controller keeps its IP address
+
 ## v1.4.5 - 2026-12-17
 
 - Stay awake: while the software runs, the PC does not go to sleep, turn its screen off or lock by itself. It is on by default on every PC. When the software is closed, Windows follows its own settings again. A lock that the site's IT forces by policy still applies
