@@ -1,5 +1,17 @@
 # SyncStream ADJD - Releases
 
+## v1.4.8 - 2026-12-23
+
+- With the network's proxy switched on in Windows, every PC keeps its content. The calls from each PC to the content server now go straight to that PC and never to the proxy. Before, the proxy answered them with its sign-in page and no PC received its pages, pictures or films until the proxy was switched off. It works the same by computer name and by IP address
+- Websites: a page that closes its own window no longer stops the page engine - the ADJD website's sign-out page does this some minutes after the site is opened. Before, every page after it stayed blank, and a hand over the Leap Motion sensor moved nothing on the page, until the software was started again
+- Websites: the ADJD website signs a signed-in PC out by itself after six minutes without a touch and then shows its white page asking to close the browser. A screen no longer stands on that page: the page that was opened comes back by itself, on the kiosk and on the room displays
+- Websites: if a page engine loses its window all the same, the software starts it again by itself and opens the page that was asked for
+- The Report says whether a proxy is set in Windows on the PC, and each time a page asked to close its window
+- Pillar Motion follows the motion controller's own command list. Release Brakes sends RSBRK: the motor power is released and the brakes open. Set Home sends Z and saves where the pillars stand as the home position, after a second tap. Return Home sends HOME. Before, Z and HOME were the other way round and the release command was RS
+- Pillar Motion: on the S stop - three clockwise circles over the pillars - the pillars complete the turn they are in and then come to the stop
+- The update page has a new loader: a glowing orb whose rim lights as the content arrives, with the live percentage at its heart and the status, the bar, the time and the file count under it. The logo no longer stands on this page
+- A rare error while a text was being placed is caught, so the text stays as it was drawn
+
 ## v1.4.7 - 2026-12-22
 
 - Leap Motion: the sensor keeps working through the day. When its frames stop, the sensor drops off or its reader stands still, the software connects to the sensor's service again by itself - what closing and opening the software did before
