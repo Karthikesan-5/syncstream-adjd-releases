@@ -1,5 +1,14 @@
 # SyncStream ADJD - Releases
 
+## v1.4.7 - 2026-12-22
+
+- Leap Motion: the sensor keeps working through the day. When its frames stop, the sensor drops off or its reader stands still, the software connects to the sensor's service again by itself - what closing and opening the software did before
+- Leap Motion: one frame the gesture set cannot take no longer stops the frames after it. The set starts clean and carries on
+- Leap Motion, a record in the Report: every change is written with its time - the service connected or gone, the sensor attached or gone, frames stopped and back, this window in front or behind, something pushed on the screen or not, each new connection and why - and one line for each minute a hand was seen. Download Report gathers it in Leap_Health.txt for each PC
+- Websites on the building's own network: an address typed without http:// that is a computer name or an IP address now opens as an http:// site, on the kiosk and in the console. A computer name typed with its port or a path opens the site instead of a search
+- Websites on the building's own network: when such a site does not connect on https:// it is tried once on http://, and the other way round. Sites on the internet are never changed
+- The Report says more when a page does not open: the reason, the state of the page channel, and when the PC's network proxy asks for a name and password
+
 ## v1.4.6 - 2026-12-22
 
 - Leap Motion, scrolling: move the whole open hand up or down, the same way it moves left or right for next and previous. One stroke is one step, and the content follows the hand: hand up goes further down, hand down goes back up
