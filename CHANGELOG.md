@@ -1,5 +1,22 @@
 # SyncStream ADJD - Releases
 
+## v1.4.9 - 2026-12-25
+
+- Hand gestures (Leap Motion): selecting is now a quick pinch. Point at a button or a link, tap the thumb and the index finger together and let go. It is clicked where the cursor stood before the fingers closed, and a tick shows on the cursor. The select reads the same finger movement as the zoom
+- Hand gestures: the push toward the screen no longer selects, and its drag and double push go with it. A hand moving toward the screen does nothing. Scrolling stays on the open palm moved up or down, and zooming on the pinch
+- Hand gestures: a closed fist moved up no longer goes Home, and a closed fist moved down no longer opens All Pages. What is on the screen stays there. A fist held still pauses a film and opening the hand plays it, as before
+- The pinch zoom is as it was: hold the pinch until the plus shows on the cursor and open the fingers to zoom in; hold the thumb and the index wide until the minus shows and pinch in to zoom out. A pinch held that long is a zoom and never a select
+- Cursor calibration takes each point from a finger held still on the target
+- Hand gestures: the open palm moved up or down is now read by the shape of the hand as well as by the count of its fingers. A fast stroke no longer goes unanswered when the sensor loses the fingers for a moment while the hand moves. The swipe left and right is as it was
+- Websites: a scroll made by hand glides in many small steps, one on every frame, like the zoom. Before, the page jumped a third of the way at once and then moved in uneven steps
+- The Report lists every palm stroke that was not taken as a scroll or a page turn, with the reason
+- Ticker Control: a Font box over the Live Message settings. System Font follows the font chosen for the software; or choose one of the fonts in the list. The text on the Ticker LED and on the preview is shown in the font chosen, and the choice is kept
+- Kinetic Pillar Control: Scene Setup, beside Reset. Put the links, pictures or films on the pillars, open Scene Setup, choose Scene 1, 2 or 3 and tap Save Pillars To Scene. A tap on that scene later sends its motion and puts the saved content back on the pillars. Clear Scene makes it a motion-only scene again; a scene with nothing saved sends its motion only, as before
+- Kinetic Pillar Control: each scene has a Run Time in Scene Setup, set in steps of five seconds and one minute, or Off. When the run time ends the stop command is sent once: the pillars finish their turn and stop, and the content stays on the pillars. It also works with the Kinetic screen closed. A stop given by hand ends the run time
+- The software has its own application icon on the program, its window and the taskbar
+- Arabic: a button or a box could, rarely, show the words of the one beside it for a moment (seen on the Search box of Kinetic Pillar Control). Fixed
+- The Report lists every select made by hand with what it landed on, and every quick pinch that selected nothing with the reason
+
 ## v1.4.8 - 2026-12-23
 
 - With the network's proxy switched on in Windows, every PC keeps its content. The calls from each PC to the content server now go straight to that PC and never to the proxy. Before, the proxy answered them with its sign-in page and no PC received its pages, pictures or films until the proxy was switched off. It works the same by computer name and by IP address
