@@ -1,5 +1,14 @@
 # SyncStream ADJD - Releases
 
+## v1.5.0 - 2026-12-28
+
+- Hand gestures (Leap Motion): the page now follows the open palm. Move the open palm up and the page moves down with it, as far as the hand goes; move the palm down and the page moves back up. The page starts to move as soon as the hand does and glides after it, the way the zoom follows the fingers
+- Hand gestures: bringing the hand back to where it started moves nothing. Stroke the same way again to go further. To go the other way, hold the hand still for a moment and then stroke the other way
+- Hand gestures: a slow, short stroke of the palm is followed as well as a fast, long one. Before, a stroke had to be fast and long to count, it was answered only after it had ended, and the page then moved most of a screen at once
+- Documents still turn one page for each stroke of the palm, and now turn while the hand is moving instead of after it has stopped. A zoomed picture or page moves its view with the palm
+- The swipe left and right, the quick pinch that selects, the pinch zoom and the cursor are as they were
+- The Report lists each stroke of the palm that the page followed, with its direction and its length
+
 ## v1.4.9 - 2026-12-25
 
 - Hand gestures (Leap Motion): selecting is now a quick pinch. Point at a button or a link, tap the thumb and the index finger together and let go. It is clicked where the cursor stood before the fingers closed, and a tick shows on the cursor. The select reads the same finger movement as the zoom
