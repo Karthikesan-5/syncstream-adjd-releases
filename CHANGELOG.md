@@ -1,5 +1,15 @@
 # SyncStream ADJD - Releases
 
+## v1.5.1 - 2026-12-29
+
+- Hand gestures (Leap Motion): a hold ring now shows on the cursor. While the thumb and the index finger stay together, a ring fills around the cursor. Let go before the ring is full and it is a select, with the tick. Keep holding until the ring is full and the plus appears; opening the fingers then zooms in
+- Hand gestures: pointing no longer arms the zoom. Before, a hand that only pointed, with its thumb folded beside the finger, could show the plus or the minus without any pinch, and the next small movement of the thumb zoomed in or out. The plus now needs a real pinch. The minus needs the thumb held out, away from the hand, with the thumb and the index wide and still until the ring is full
+- Hand gestures: the zoom takes a little longer to arm, about 0.8 second instead of 0.5. A pinch let go within that time is a select
+- Hand gestures: a quick pinch while the minus shows is a select. The zoom out it began is taken back and the size stays as it was. A quick pinch soon after a zoom in is a select too. To zoom in again, bring the fingers together for about a third of a second and open them
+- The cursor, the swipe left and right and the page that follows the open palm up and down are as they were
+- Pillar Motion: Release Brakes now sends LSBRK. It sent RSBRK before
+- The Report notes each time the zoom was not armed because the hand was only pointing
+
 ## v1.5.0 - 2026-12-28
 
 - Hand gestures (Leap Motion): the page now follows the open palm. Move the open palm up and the page moves down with it, as far as the hand goes; move the palm down and the page moves back up. The page starts to move as soon as the hand does and glides after it, the way the zoom follows the fingers
